@@ -21,4 +21,4 @@ Click "Next >".
 ## **7.**
 ![](https://i.ibb.co/Jx01d0Q/7.png)
 Click "Launch amogus" and "Finish". Amogus was installed.
-### [Click Here](https://github.com/Hello123170/amogus-program/archive/refs/tags/1.zip) to download amogus without installer.
+###### [Click Here](https://github.com/Hello123170/amogus-program/archive/refs/tags/1.zip) to download amogus without installer.
