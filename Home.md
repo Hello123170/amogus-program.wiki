@@ -7,10 +7,13 @@ Welcome to the amogus-program wiki!
 
 
 ## [Click Here](https://github.com/Hello123170/amogus-program/wiki/Installer-Setup-Tutorial) to see the Installer tutorial!
-.
-.
-.
-.
-.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
  
 ###### [Click Here](https://github.com/Hello123170/amogus-program/archive/refs/tags/1.zip) to download amogus-program without installer
