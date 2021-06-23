@@ -5,7 +5,7 @@ Welcome to the amogus-program wiki!
 
 
 
-
+## [Click Here](https://github.com/Hello123170/amogus-program/blob/main/amogus-setup.exe?raw=true) to downlaod amogus-V.2.2!
 ## [Click Here](https://github.com/Hello123170/amogus-program/wiki/Installer-Setup-Tutorial) to see the Installer tutorial!
  
  
